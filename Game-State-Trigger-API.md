@@ -1,5 +1,3 @@
-# Game State Trigger API
-___
 
 Many game state properties do not change at regular frequent intervals.  Examples of such properties include: 3d sound states, non-3d sound states, and player scores/stats.
 
