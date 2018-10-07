@@ -10,3 +10,11 @@ Game state trigger objects are sent over the socket via the **trigger** channel.
  state: 'off'
 }
 ```
+```
+{
+ type: 'stat',
+ playerName: 'Alicia',
+ statName: 'score',
+ value: 100
+}
+```
