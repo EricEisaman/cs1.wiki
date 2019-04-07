@@ -1,6 +1,6 @@
-* Create simple GET / SET wrapper functions which handle the required conversions between strings and JSON.
-
-* Send all public data to all clients ASAP.  ( Consider web worker. )
+* Migrate to lowdb.
+  * Send the player's public data to all clients when sending new player data.
+  * When sending players already here, send all players' public data from database as well.
 
 * On client side socket disconnect, restart game.
 
