@@ -2,7 +2,7 @@
 	* position
 	* rotation
 	* avatar
-	* message (Still to be implemented in recent version.)
+	* message (Still to be implemented in current version.)
 * An individual grabbable body's data is sent over the network when:
 	* The body is in a **moving** state when update is called.
 	* An event or socket message may be emitted or state change made due to a game state trigger.
