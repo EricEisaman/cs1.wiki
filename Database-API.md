@@ -54,10 +54,11 @@ socket.on('db-success',data);
 ## 💾 Data Retrieval
 
 ```js
-socket.emit('db-get','avatar');
+socket.on('db-get', key => {
 
-socket.on('db-data',response=>{
-  console.log(response); //{key:'avatar', value: 'Mary'};
+  socket.emit('db-data', data});
 });
+
+
 ```
 
