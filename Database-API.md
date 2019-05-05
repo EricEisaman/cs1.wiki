@@ -40,6 +40,11 @@ CS1.socket.on('db-data',response=>{
 
 socket.on('db-store',data=>{
 //check against allowed keys
+if(!allowedKeys.includes(Object.keys(data)[0]){
+  socket.emit('db-fail',data);
+  socket.emit('log','You attempted to store data to an unauthorized key!);
+  console.log('Client attempted to store data to an unauthorized key!');
+}
 //check against max data length
 if(JSON.stringify(data).length > maxstore){
   socket.emit('db-fail',data);
