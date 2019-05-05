@@ -1,4 +1,6 @@
 Provided by **userdata** component
+
+⚠️ Note: **userdata** requires **process.env.ALLOWED_KEYS** to be set in the **.env** file.
 ____
 
 # Client Side
@@ -30,9 +32,6 @@ function setAvatar(value){
 
 CS1.db.get('avatar', setAvatar);
 ```
-
-
-⚠️ Note: **db-fail** is only sent if **db-store** fails, while  **db-get** fails silently.
 
 
 # Server Side
