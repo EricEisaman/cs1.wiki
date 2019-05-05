@@ -7,14 +7,14 @@ Moving soon to **lowdb**.
 ## 💾 Data Storage
 
 ```js
-CS1.socket.emit('db-store',{key:'avatar', value: 'Mary'});
+CS1.socket.emit('db-store',{avatar : 'Mary'});
 
 CS1.socket.on('db-fail',response=>{
-  console.log(response); //{key:'avatar', value: 'Mary'};
+  console.log(response); //{avatar : 'Mary'};
 });
 
 CS1.socket.on('db-success',response=>{
-  console.log(response); //{key:'avatar', value: 'Mary'};
+  console.log(response); //{avatar : 'Mary'};
 });
 ```
 
@@ -24,7 +24,7 @@ CS1.socket.on('db-success',response=>{
 CS1.socket.emit('db-get','avatar');
 
 CS1.socket.on('db-data',response=>{
-  console.log(response); //{key:'avatar', value: 'Mary'};
+  console.log(response); //{avatar : 'Mary'};
 });
 ```
 
