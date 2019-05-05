@@ -7,8 +7,9 @@ ____
 
 ```js
 //This is the callback function run when your data arrives from the database.
-function onAvatarSaved(data){
-  if(data=='success'){
+//The returned status will either be 'success' or 'fail'.
+function onAvatarSaved(status){
+  if(status=='success'){
      //DO SOMETHING
    }else{
      //DO SOMETHING ELSE
