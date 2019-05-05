@@ -6,6 +6,7 @@ ____
 ## 💾 Data Storage
 
 ```js
+//This is the callback function run when your data arrives from the database.
 function onAvatarSaved(data){
   if(data=='success'){
      //DO SOMETHING
