@@ -37,7 +37,7 @@ CS1.socket.on('db-data',response=>{
 ## 💾 Data Storage
 
 ```js
-
+let allowedKeys = ['avatar','lastScore'];
 socket.on('db-store',data=>{
 //check against allowed keys
 if(!allowedKeys.includes(Object.keys(data)[0]){
