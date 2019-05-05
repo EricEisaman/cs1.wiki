@@ -1,31 +1,32 @@
-[ NOT YET IMPLEMENTED ]
-
-Moving soon to **lowdb**.
+Provided by **userdata** component
+____
 
 # Client Side
  
 ## 💾 Data Storage
 
 ```js
-CS1.socket.emit('db-store',{avatar : 'Mary'});
+function onAvatarSaved(data){
+  if(data=='success'){
+     //DO SOMETHING
+   }else{
+     //DO SOMETHING ELSE
+   }
+}
 
-CS1.socket.on('db-fail',response=>{
-  console.log(response); //{avatar : 'Mary'};
-});
 
-CS1.socket.on('db-success',response=>{
-  console.log(response); //{avatar : 'Mary'};
-});
+CS1.db.save({avatar : 'Jill'} , onAvatarSaved)
 ```
 
 ## 💾 Data Retrieval
 
 ```js
-CS1.socket.emit('db-get','avatar');
+//This is the callback function run when your data arrives from the database.
+function setAvatar(value){
+   //Set the avatar based on the value.
+}
 
-CS1.socket.on('db-data',response=>{
-  console.log(response); //{avatar : 'Mary'};
-});
+CS1.db.get('avatar', setAvatar);
 ```
 
 
@@ -36,34 +37,9 @@ CS1.socket.on('db-data',response=>{
  
 ## 💾 Data Storage
 
-```js
-let allowedKeys = ['avatar','lastScore'];
-socket.on('db-store',data=>{
-//check against allowed keys
-if(!allowedKeys.includes(Object.keys(data)[0]){
-  socket.emit('db-fail',data);
-  socket.emit('log','You attempted to store data to an unauthorized key!);
-  console.log('Client attempted to store data to an unauthorized key!');
-}
-//check against max data length
-if(JSON.stringify(data).length > maxstore){
-  socket.emit('db-fail',data);
-  socket.emit('log','You attempted to store too much data and have been denied!);
-  console.log('Client attempted to store too much data and was denied!');
-}
-  
-socket.on('db-success',data);
-});
-```
+Implements gets an array of allowed keys from **process.env.ALLOWED_KEYS**.
 
-## 💾 Data Retrieval
-
-```js
-socket.on('db-get', key => {
-
-  socket.emit('db-data', data});
-});
+Implements a **maxstore** variable to limit the size of any saved data.
 
 
-```
 
