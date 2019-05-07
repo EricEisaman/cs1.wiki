@@ -1,4 +1,4 @@
-Currently on the **gameStart** event has been implemented.  
+The **gameStart** event has been implemented in the following fashion: 
 
 ```
 // Create a new event    
