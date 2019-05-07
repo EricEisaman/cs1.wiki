@@ -1,3 +1,13 @@
+## lessons
+
+New lesson ideas:
+* dependency injection
+* closures
+* scope
+* events
+* listeners
+* hooks
+
 ## ufo component
 
 The current ufo component, used in the CS1 Game Engine demo, simply broadcasts the ufo target to all players.  This avoids sending ufo position and rotation data continuously across the network and enables ufo motion to be carried out smoothly on each client.  This does however present the drawback that the ufo will currently always start at the same point which means it may already be above a target yet on a recently logged in player it will take some time to get to the target.  **I could do a one time network request to get the position of the ufo if it has a target.**
