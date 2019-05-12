@@ -1,3 +1,8 @@
+## Cache Strategies
+
+* cache first then fallback to the network (**To be set as DEFAULT**)
+* offer more cache strategies and explanations
+
 ## lessons
 
 New lesson ideas:
