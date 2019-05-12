@@ -1,3 +1,8 @@
+## IoT API
+
+The current demo does not yet implement multiplayer synchronization of IoT device state.
+
+
 ## Cache Strategies
 
 * cache first then fallback to the network (**To be set as DEFAULT**)
