@@ -1,5 +1,5 @@
 # Login Credentials
-This is step one.
+This is step one where the user logs in using a **username** and a **password**.
 
 # Public IP and Local IP
 Can be checked for abnormal account access.
