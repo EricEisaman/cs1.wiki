@@ -2,7 +2,7 @@
 This is step one where the user logs in using a **username** and a **password**.
 
 # Public IP and Local IP
-Can be checked for abnormal account access.
+Can be checked for abnormal account access. If suspicious activity is discovered, the user can be notified that their account may be compromised.
 ## Implementation
 ### Clientside
 ```js
