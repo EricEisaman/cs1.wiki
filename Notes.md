@@ -1,6 +1,12 @@
+## Player and Collectible Component 
+
+Separate the detecting of an avatar upgrade collectible from the setting of the player avatar.  Conduct the setting of the player avatar through the **Player component**.
+
+
+
 ## IoT API
 
-The current demo does not yet implement multiplayer synchronization of IoT device state.
+I plan to add a Foreign Function Interface (FFI) for more robust implementations.
 
 
 ## Cache Strategies
