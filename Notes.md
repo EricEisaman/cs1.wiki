@@ -1,6 +1,6 @@
 ## Player and Collectible Component 
 
-Separate the detecting of an avatar upgrade collectible from the setting of the player avatar.  Conduct the setting of the player avatar through the **Player component**.
+Separate the detecting of an avatar upgrade collectible from the setting of the player avatar.  Conduct the setting of the player avatar through the **player component**.
 
 
 
