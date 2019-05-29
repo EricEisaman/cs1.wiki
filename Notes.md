@@ -1,3 +1,7 @@
+## State Tracking
+
+Consider the A-Frame state component to store game state.  Also, check device characteristics early on and store in CS1 global object.  
+
 ## Player and Collectible Component 
 
 Separate the detecting of an avatar upgrade collectible from the setting of the player avatar.  Conduct the setting of the player avatar through the **player component**.
