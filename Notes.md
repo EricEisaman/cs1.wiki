@@ -1,6 +1,12 @@
+## Socket Addons
+
+We need to decide upon a baseline socket messaging API contained within the main client and main server sockets.  Any additional messaging and associated functionality should be brought in via **addons**.
+
 ## State Tracking
 
-Consider the A-Frame state component to store game state.  Also, check device characteristics early on and store in CS1 global object.  
+Consider the A-Frame state component to store game state on client.  Also, check device characteristics early on and store in CS1 global object. 
+
+On server side the **main-socket.js** holds a state object which is passed to socket addons requiring it. 
 
 ## Player and Collectible Component 
 
