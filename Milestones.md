@@ -1,6 +1,6 @@
 * Suggested new lessons
 	* Player Data
-		* gamestate
+		* gamestate  (transient data - in server variables/RAM)
 		```
 		socket.on('send-update',function(data){
           if(state.players[socket.id] == null || !socket.auth) return;
@@ -15,7 +15,7 @@
           }
         });  
 		```
-		* database
+		* database (persistent data - in file stored on server)
 	* Python Data Structures [ref.](https://docs.python.org/3/tutorial/datastructures.html)
 	* Stats with consequence
 		* Health affecting speed.
