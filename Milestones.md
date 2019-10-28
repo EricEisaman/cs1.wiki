@@ -2,6 +2,7 @@
 	* Player Data
 		* gamestate  (transient data - in server variables/RAM)
 		```
+		//Server Socket 'send-update' message event handler
 		socket.on('send-update',function(data){
           if(state.players[socket.id] == null || !socket.auth) return;
           state.players[socket.id].position = data.position; 
