@@ -16,6 +16,12 @@
         });  
 		```
 		* database (persistent data - in file stored on server)
+			* The .env file contains an environment variable used to specify valid userdata keys.
+			```
+			#Used by the userdata component
+			#Example value: "avatar lastScore"
+			DATABASE_API_PROPERTIES=
+			```
 	* Python Data Structures [ref.](https://docs.python.org/3/tutorial/datastructures.html)
 	* Stats with consequence
 		* Health affecting speed.
