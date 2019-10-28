@@ -1,5 +1,21 @@
 * Suggested new lessons
 	* Player Data
+		* gamestate
+		```
+		socket.on('send-update',function(data){
+          if(state.players[socket.id] == null || !socket.auth) return;
+          state.players[socket.id].position = data.position; 
+          state.players[socket.id].rotation = data.rotation;
+          state.players[socket.id].faceIndex = data.faceIndex;
+          if(data.lhp){
+            state.players[socket.id].lhp = data.lhp;
+            state.players[socket.id].lhr = data.lhr;
+            state.players[socket.id].rhp = data.rhp;
+            state.players[socket.id].rhr = data.rhr;
+          }
+        });  
+		```
+		* database
 	* Python Data Structures [ref.](https://docs.python.org/3/tutorial/datastructures.html)
 	* Stats with consequence
 		* Health affecting speed.
