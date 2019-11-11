@@ -137,10 +137,6 @@
       <div id="loading-screen"></div>
    </div>
   
-   <!-- Used for slide navigation of vrui main div  -->
-  <div id="slide2" class="slide"/>
-  <div id="slide3" class="slide"/>
-  <div id="slide4" class="slide"/>
   
    <div id="scene-container" style="position:relative; display:none" >
      
