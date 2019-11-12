@@ -3,7 +3,7 @@
 ```
 {
     "gameName": "Clean Start",
-	"welcomeMsg": "This world can be anything you dream it to be. ...  a carnival ... a haunted house .... a city ... anything ... it is all up to you.  You are the master.   All power and glory go to you.",
+	"welcomeMsg": "This world can be anything you dream it to be. ...  a carnival ... a haunted house .... a city ... anything ... it is all up to you.  You have the power to create.   May inspiration dwell in you forever.",
   "playerLeftMsg": "... has packed up and headed for home.",
     "theme": {
         "fontFamily": "Arial",
