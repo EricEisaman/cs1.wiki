@@ -18,24 +18,10 @@
   "avatar": {
     "models": [
       {
-        "type": 2,
-        "url": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_head.glb?v=1566741683664",
-        "lefthand": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_lefthand.glb?v=1566749593952",
-        "righthand": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_righthand.glb?v=1566749593705",
-        "scale": 1,
-        "yOffset": 0,
-        "animations": {
-          "idle": "idle",
-          "walk": "walk"
-        },
-        "msg": {
-          "color": "orange",
-          "offset": "0 1.75 0"
-        }
-      },
-      {
         "type": 1,
         "url": "https://cdn.glitch.com/7001d18b-ab06-4934-84ee-f9bc0645e42c%2Fchip_eyes_pack.glb?1553596528401",
+        "thumbnail":"https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fchip.png?v=1567384714024",
+        "name":"Chip",
         "scale": 0.75,
         "yOffset": 0.1,
         "animations": {
@@ -50,6 +36,8 @@
       {
         "type": 1,
         "url": "https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fmel.glb?v=1567388543651",
+        "thumbnail":"https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fmel.png?v=1567389128396",
+        "name":"Mel",
         "scale": 0.75,
         "yOffset": 0.1,
         "animations": {
@@ -59,6 +47,24 @@
         "msg": {
           "color": "orange",
           "offset": "0 4 0"
+        }
+      },
+      {
+        "type": 2,
+        "url": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_head.glb?v=1566741683664",
+        "lefthand": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_lefthand.glb?v=1566749593952",
+        "righthand": "https://cdn.glitch.com/984a335f-9425-469e-8978-85c88c06d624%2Fboz_righthand.glb?v=1566749593705",
+        "thumbnail":"https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fvr.png?v=1567383953311",
+        "name":"VR-1",
+        "scale": 1,
+        "yOffset": 0,
+        "animations": {
+          "idle": "idle",
+          "walk": "walk"
+        },
+        "msg": {
+          "color": "orange",
+          "offset": "0 1.75 0"
         }
       }
     ]
@@ -85,7 +91,6 @@
     "welcomeDelay": 4000
   }
 }
-
 
 ```
 
@@ -123,7 +128,7 @@
     <meta name="HandheldFriendly" content="true" />
     <link rel="stylesheet" type="text/css" href="bundle.css" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="canonical" href="https://game-dev.glitch.me/" />
+    <link rel="canonical" href="https://clean-start.glitch.me/" />
     <link
       rel="shortcut icon"
       href="https://cdn.glitch.com/376a6bb1-e9b2-4998-af7a-cc4ea70344b8%2FCS1_Clean_logo_64.png?v=1575125604200"
@@ -170,24 +175,9 @@
             src="https://cdn.glitch.com/36918312-2de3-4283-951d-240b263949f7%2Fgrass1.png?v=1561979604396"
           />
           <img
-            id="vr1"
-            crossorigin="anonymous"
-            src="https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fvr.png?v=1567383953311"
-          />
-          <img
             id="cs1"
             crossorigin="anonymous"
             src="https://cdn.glitch.com/a66c3f5c-9aba-45c0-952e-ccc59d8b0df3%2FCS1_logo_512.png?v=1564891633017"
-          />
-          <img
-            id="chip"
-            crossorigin="anonymous"
-            src="https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fchip.png?v=1567384714024"
-          />
-          <img
-            id="mel"
-            crossorigin="anonymous"
-            src="https://cdn.glitch.com/fec96da0-7526-4b9a-aecf-3abbbe7fcdc5%2Fmel.png?v=1567389128396"
           />
         </a-assets>
 
