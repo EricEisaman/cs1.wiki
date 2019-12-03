@@ -583,3 +583,35 @@ export default (() => {
 
 
 ```
+
+___
+
+**public/manifest.json**
+
+___
+
+```
+{
+  "name": "CS1 Space",
+  "short_name": "Space",
+  "description": "Introduction to Computer Science through Game Design and Development.",
+  "icons": [
+    {
+      "sizes": "192x192",
+      "type": "image/png",
+      "src": "https://cdn.glitch.com/e0de11d2-e441-4918-b281-cf84cc97401d%2FCS1_Space_192.png?v=1574405959516"
+    },
+    {
+      "sizes": "512x512",
+      "type": "image/png",
+      "src": "https://cdn.glitch.com/e0de11d2-e441-4918-b281-cf84cc97401d%2FCS1_Space_512.png?v=1574405960751"
+    }
+  ],
+  "display": "fullscreen",
+  "orientation":"landscape",
+  "background_color": "white",
+  "theme_color": "maroon",
+  "start_url": "/index.html"
+}
+
+```
