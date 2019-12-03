@@ -247,7 +247,7 @@
 
 ___
 
-**public/manifest.json
+**public/manifest.json**
 
 ___
 
