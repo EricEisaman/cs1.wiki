@@ -32,7 +32,7 @@ ___
     <meta name="HandheldFriendly" content="true" />
     <link rel="stylesheet" type="text/css" href="bundle.css" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="canonical" href="https://clean-start.glitch.me/" />
+    <link rel="canonical" href="https://cs1-space.glitch.me/" />
     <link
       rel="shortcut icon"
       href="https://cdn.glitch.com/a66c3f5c-9aba-45c0-952e-ccc59d8b0df3%2FCS1_logo_64.png?v=1564891473540"
