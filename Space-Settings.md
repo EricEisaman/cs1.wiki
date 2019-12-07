@@ -32,19 +32,19 @@ ___
     <meta name="HandheldFriendly" content="true" />
     <link rel="stylesheet" type="text/css" href="bundle.css" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="canonical" href="https://cs1-space.glitch.me/" />
+    <link rel="canonical" href="https://clean-start.glitch.me/" />
     <link
       rel="shortcut icon"
-      href="https://cdn.glitch.com/e0de11d2-e441-4918-b281-cf84cc97401d%2FCS1_Space_64.png?v=1574405959069"
+      href="https://cdn.glitch.com/a66c3f5c-9aba-45c0-952e-ccc59d8b0df3%2FCS1_logo_64.png?v=1564891473540"
     />
 
-    <script src="//aframe.io/releases/0.9.2/aframe.min.js"></script>
+    <!--<script src="brython.js"></script>-->
+    <script src="aframe-v0.9.2.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/EricEisaman/aframe-keyboard/dist/aframe-keyboard.min.js"></script>
     <script src="//cdn.rawgit.com/donmccurdy/aframe-extras/v6.0.0/dist/aframe-extras.js"></script>
     <script src="https://unpkg.com/aframe-environment-component@1.1.0/dist/aframe-environment-component.min.js"></script>
     <script src="/socket.io/socket.io.js"></script>
 
-    <!--     <script src="https://cdn.jsdelivr.net/gh/EricEisaman/aframe-jukebox@v0.1.13/dist/aframe-jukebox.min.js" ></script> -->
     <!-- aframe-jukebox includes the htmlembed component used in vrui in the main bundle -->
     <script src="aframe-jukebox.min.js"></script>
 
@@ -85,7 +85,7 @@ ___
           />
         </a-assets>
 
-        <!-- You can use a ground plane or simply add a floor in your scene model. -->
+        <!-- You can use a ground plane, the environment ground, or add ground to your scene model. -->
         <!--       <a-plane id="ground" material="src:#grass; repeat: 700 700; 
                transparent: true; shader: flat" height="500" width="500" 
                position="0 0.1 0" rotation="-90 0 0"></a-plane> -->
