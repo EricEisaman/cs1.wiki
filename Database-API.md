@@ -27,8 +27,12 @@ CS1.db.set({avatar : 'Jill'} , onAvatarSaved)
 ```js
 //This is the callback function run when your data arrives from the database.
 function setAvatar(result){
-   //Set the avatar based on the value.
-   CS1.socket.playerData.faceIndex = result.value;
+  if(result.success){
+     //Set the avatar based on the value.
+     CS1.socket.playerData.faceIndex = result.value;
+   }else{
+     console.log(result.error);
+   } 
 }
 
 CS1.db.get('avatar', setAvatar);
