@@ -10,11 +10,11 @@ ____
 ```js
 //This is the callback function run when your data arrives from the database.
 //The returned status will either be 'success' or 'fail'.
-function onAvatarSaved(status){
-  if(status=='success'){
+function onAvatarSaved(result){
+  if(result.success){
      //DO SOMETHING
    }else{
-     //DO SOMETHING ELSE
+     console.log(result.error);
    }
 }
 
@@ -26,8 +26,9 @@ CS1.db.set({avatar : 'Jill'} , onAvatarSaved)
 
 ```js
 //This is the callback function run when your data arrives from the database.
-function setAvatar(value){
+function setAvatar(result){
    //Set the avatar based on the value.
+   CS1.socket.playerData.faceIndex = result.value;
 }
 
 CS1.db.get('avatar', setAvatar);
